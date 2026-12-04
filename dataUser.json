@@ -1,0 +1,16 @@
+[
+ {
+  "name": "mohamed",
+  "age": 25,
+  "acount": "exemple@gmail.com",
+  "lang": "ar",
+  "lastLevel": {
+   "lastLevelIdx": 1
+  },
+  "roby": 100,
+  "xp": 50,
+  "LV": 1,
+  "RP": 100,
+  "rank": 1
+ }
+]
